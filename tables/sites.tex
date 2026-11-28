@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\caption{Error at the NIST delay spreads on the NR and LTE maps}
+\label{tab:sites}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{ll rrr rrr rrr}
+\toprule
+ & & \multicolumn{3}{c}{Steam, 36 ns} & \multicolumn{3}{c}{Shop, 74 ns} & \multicolumn{3}{c}{Automotive, 132 ns} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+Map & Design & 5 & 15 & 25 & 5 & 15 & 25 & 5 & 15 & 25 \\
+\midrule
+NR type 1 & Wiener, exponential & $-$21.9 & $-$30.7 & $-$39.8 & $-$19.7 & $-$28.4 & $-$37.4 & $-$17.8 & $-$26.4 & $-$35.3 \\
+ & Wiener, span rule & $-$21.5 & $-$30.2 & $-$39.4 & $-$19.1 & $-$27.9 & $-$36.9 & $-$17.2 & $-$25.9 & $-$34.9 \\
+ & Wiener, prefix-wide & $-$13.1 & $-$23.0 & $-$33.0 & $-$13.2 & $-$23.0 & $-$33.0 & $-$13.3 & $-$23.1 & $-$33.0 \\
+ & Linear & $-$6.2 & $-$16.2 & $-$26.2 & $-$6.2 & $-$16.2 & $-$26.2 & $-$6.2 & $-$16.2 & $-$26.2 \\
+\midrule
+NR type 2 & Wiener, exponential & $-$20.4 & $-$29.2 & $-$38.2 & $-$18.2 & $-$26.8 & $-$35.8 & $-$16.4 & $-$24.9 & $-$33.7 \\
+ & Wiener, span rule & $-$19.8 & $-$28.7 & $-$37.7 & $-$17.6 & $-$26.3 & $-$35.3 & $-$15.7 & $-$24.3 & $-$33.2 \\
+ & Wiener, prefix-wide & $-$11.4 & $-$21.2 & $-$31.1 & $-$11.5 & $-$21.2 & $-$31.0 & $-$11.6 & $-$21.2 & $-$31.0 \\
+ & Linear & $-$6.3 & $-$16.3 & $-$26.3 & $-$6.3 & $-$16.3 & $-$26.3 & $-$6.3 & $-$16.3 & $-$26.2 \\
+\midrule
+LTE CRS & Wiener, exponential & $-$20.4 & $-$29.1 & $-$38.2 & $-$18.2 & $-$26.8 & $-$35.8 & $-$16.4 & $-$24.9 & $-$33.7 \\
+ & Wiener, span rule & $-$19.8 & $-$28.7 & $-$37.7 & $-$17.6 & $-$26.3 & $-$35.3 & $-$15.7 & $-$24.3 & $-$33.3 \\
+ & Wiener, prefix-wide & $-$8.7 & $-$18.3 & $-$28.3 & $-$8.8 & $-$18.4 & $-$28.3 & $-$8.9 & $-$18.4 & $-$28.3 \\
+ & Linear & $-$6.7 & $-$16.7 & $-$26.7 & $-$6.7 & $-$16.7 & $-$26.7 & $-$6.7 & $-$16.7 & $-$26.7 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\leftskip=0pt\raggedright Error in dB at the exponential profiles with the NIST delay spreads, for SNRs of 5, 15 and 25~dB (column heads); on these profiles the exponential design is the matched design\par}
+\end{table*}

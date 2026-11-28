@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\caption{Coded link at a block error rate of 10 percent}
+\label{tab:coded}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lccccc}
+\toprule
+& \multicolumn{2}{c}{QPSK} & \multicolumn{2}{c}{16-QAM} & \\
+Estimator & coded link & measure & coded link & measure & largest difference \\
+\midrule
+Linear & 2.7 (2.3 to 3.3) & 2.5 & 2.3 (2.1 to 2.6) & 2.3 & 0.8 \\
+Wiener, prefix-wide & 1.3 (0.6 to 2.1) & 1.2 & 1.1 (0.5 to 1.8) & 1.2 & 0.3 \\
+Wiener, span rule & 0.3 (0.0 to 0.5) & 0.3 & 0.3 (0.1 to 0.5) & 0.3 & 0.2 \\
+Wiener, exponential & 0.3 (0.0 to 0.5) & 0.2 & 0.3 (0.1 to 0.5) & 0.3 & 0.1 \\
+Wiener, matched & 0.3 (0.0 to 0.5) & 0.2 & 0.2 (0.1 to 0.5) & 0.2 & 0.1 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\leftskip=0pt\raggedright SNR loss relative to the perfectly known channel (dB), median (range) over the six NIST profiles on the NR type 1 and LTE maps, the SNR loss of the link-level measure at the same SNR (median), and the largest difference between the two\par}
+\end{table*}

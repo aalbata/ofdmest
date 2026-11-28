@@ -1,0 +1,28 @@
+\begin{table}[b]
+\caption{Cost of the estimators per OFDM symbol}
+\label{tab:cost}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{llrrrr}
+\toprule
+Map & Estimator & Mult. & Design & Dense & Struct. \\
+ & & & (ms) & (\si{\micro\second}) & (\si{\micro\second}) \\
+\midrule
+NR type 1 & Nearest pilot & 0 & 0.5 & 15 & 4 \\
+NR type 1 & Linear & 2448 & 3.7 & 15 & 22 \\
+NR type 1 & Spline & 6732 & 8.7 & 15 & n/a \\
+NR type 1 & Transform domain & 16\,384 & 3.5 & 15 & 20 \\
+NR type 1 & Wiener, prefix-wide & 749\,088 & 33.1 & 14 & n/a \\
+NR type 1 & Wiener, matched & 749\,088 & 29.1 & 16 & n/a \\
+LTE CRS & Nearest pilot & 0 & 1.1 & 50 & 22 \\
+LTE CRS & Linear & 4800 & 8.4 & 46 & 53 \\
+LTE CRS & Spline & 9200 & 15.0 & 29 & n/a \\
+LTE CRS & Transform domain & 27\,606 & 20.5 & 29 & 58 \\
+LTE CRS & Wiener, prefix-wide & 960\,000 & 70.2 & 36 & n/a \\
+LTE CRS & Wiener, matched & 960\,000 & 64.1 & 33 & n/a \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\leftskip=0pt\raggedright Real multiplications of a straightforward implementation (Mult.), design time of the matrix, and measured application time per symbol as a stored matrix (Dense) and as a structured implementation where one exists (Struct.)\par}
+\end{table}

@@ -1,0 +1,55 @@
+rms_delay_spread_ns,scenario,map,indices,objective_db,ga_seconds,ga_maps_evaluated
+25.0,clean band,anchored,0 9 18 27 36 45 54 63,-13.816090592195174,,
+25.0,clean band,centred,4 12 20 28 36 44 52 60,-13.600350312625906,,
+25.0,clean band,genetic algorithm,0 9 18 27 36 45 54 63,-13.816090592195174,0.5317962000262924,531.0
+25.0,interferer on tones 8 to 15 (+20 dB),anchored,0 9 18 27 36 45 54 63,-2.5558764858762615,,
+25.0,interferer on tones 8 to 15 (+20 dB),centred,4 12 20 28 36 44 52 60,-3.0021170139384017,,
+25.0,interferer on tones 8 to 15 (+20 dB),"anchored, moved off interferer",0 7 18 27 36 45 54 63,-13.769091449233725,,
+25.0,interferer on tones 8 to 15 (+20 dB),"centred, moved off interferer",4 16 20 28 36 44 52 60,-13.457002517537314,,
+25.0,interferer on tones 8 to 15 (+20 dB),genetic algorithm,0 7 17 27 36 45 54 63,-13.783208666967123,0.608726900012698,638.0
+25.0,interferer on tones 20 to 27 (+20 dB),anchored,0 9 18 27 36 45 54 63,-2.555876485876261,,
+25.0,interferer on tones 20 to 27 (+20 dB),centred,4 12 20 28 36 44 52 60,-3.0021170139384017,,
+25.0,interferer on tones 20 to 27 (+20 dB),"anchored, moved off interferer",0 9 18 28 36 45 54 63,-13.804297136941742,,
+25.0,interferer on tones 20 to 27 (+20 dB),"centred, moved off interferer",4 12 19 28 36 44 52 60,-13.591426684553259,,
+25.0,interferer on tones 20 to 27 (+20 dB),genetic algorithm,0 9 18 28 37 45 54 63,-13.804297136941743,0.587095600028988,686.0
+25.0,interferer on tones 44 to 51 (+20 dB),anchored,0 9 18 27 36 45 54 63,-2.555876485876261,,
+25.0,interferer on tones 44 to 51 (+20 dB),centred,4 12 20 28 36 44 52 60,-3.002117013938401,,
+25.0,interferer on tones 44 to 51 (+20 dB),"anchored, moved off interferer",0 9 18 27 36 43 54 63,-13.769091449233725,,
+25.0,interferer on tones 44 to 51 (+20 dB),"centred, moved off interferer",4 12 20 28 36 43 52 60,-13.591426684553259,,
+25.0,interferer on tones 44 to 51 (+20 dB),genetic algorithm,0 9 18 27 36 43 53 62,-13.786869424459029,0.6508872999693267,764.0
+50.0,clean band,anchored,0 9 18 27 36 45 54 63,-11.16417278531155,,
+50.0,clean band,centred,4 12 20 28 36 44 52 60,-11.39130460469487,,
+50.0,clean band,genetic algorithm,3 12 20 28 36 44 52 60,-11.458375778700203,0.6093373000039719,669.0
+50.0,interferer on tones 8 to 15 (+20 dB),anchored,0 9 18 27 36 45 54 63,-2.2907002279962967,,
+50.0,interferer on tones 8 to 15 (+20 dB),centred,4 12 20 28 36 44 52 60,-2.758194324902732,,
+50.0,interferer on tones 8 to 15 (+20 dB),"anchored, moved off interferer",0 7 18 27 36 45 54 63,-11.031569756249,,
+50.0,interferer on tones 8 to 15 (+20 dB),"centred, moved off interferer",4 16 20 28 36 44 52 60,-10.915073917654226,,
+50.0,interferer on tones 8 to 15 (+20 dB),genetic algorithm,1 7 17 27 36 44 52 60,-11.236078334223139,0.6469230999937281,685.0
+50.0,interferer on tones 20 to 27 (+20 dB),anchored,0 9 18 27 36 45 54 63,-2.2907002279962967,,
+50.0,interferer on tones 20 to 27 (+20 dB),centred,4 12 20 28 36 44 52 60,-2.758194324902732,,
+50.0,interferer on tones 20 to 27 (+20 dB),"anchored, moved off interferer",0 9 18 28 36 45 54 63,-11.130346721067063,,
+50.0,interferer on tones 20 to 27 (+20 dB),"centred, moved off interferer",4 12 19 28 36 44 52 60,-11.358401624088037,,
+50.0,interferer on tones 20 to 27 (+20 dB),genetic algorithm,3 11 19 28 36 44 52 60,-11.458375778700203,0.6620651000412181,730.0
+50.0,interferer on tones 44 to 51 (+20 dB),anchored,0 9 18 27 36 45 54 63,-2.2907002279962967,,
+50.0,interferer on tones 44 to 51 (+20 dB),centred,4 12 20 28 36 44 52 60,-2.758194324902732,,
+50.0,interferer on tones 44 to 51 (+20 dB),"anchored, moved off interferer",0 9 18 27 36 43 54 63,-11.031569756249,,
+50.0,interferer on tones 44 to 51 (+20 dB),"centred, moved off interferer",4 12 20 28 36 43 52 60,-11.358401624088037,,
+50.0,interferer on tones 44 to 51 (+20 dB),genetic algorithm,3 12 20 28 36 43 52 60,-11.424962674868768,0.606715300003998,680.0
+100.0,clean band,anchored,0 9 18 27 36 45 54 63,-6.083940456803427,,
+100.0,clean band,centred,4 12 20 28 36 44 52 60,-6.557390234856216,,
+100.0,clean band,genetic algorithm,3 12 20 28 36 44 52 60,-6.586162461302591,0.6429826999665238,691.0
+100.0,interferer on tones 8 to 15 (+20 dB),anchored,0 9 18 27 36 45 54 63,-1.1918636356395524,,
+100.0,interferer on tones 8 to 15 (+20 dB),centred,4 12 20 28 36 44 52 60,-1.6862420880091877,,
+100.0,interferer on tones 8 to 15 (+20 dB),"anchored, moved off interferer",0 7 18 27 36 45 54 63,-6.002752850503871,,
+100.0,interferer on tones 8 to 15 (+20 dB),"centred, moved off interferer",4 16 20 28 36 44 52 60,-6.174619728909746,,
+100.0,interferer on tones 8 to 15 (+20 dB),genetic algorithm,4 16 22 28 36 44 52 60,-6.281714648063623,0.5833439000416547,720.0
+100.0,interferer on tones 20 to 27 (+20 dB),anchored,0 9 18 27 36 45 54 63,-1.1918636356395524,,
+100.0,interferer on tones 20 to 27 (+20 dB),centred,4 12 20 28 36 44 52 60,-1.6862420880091877,,
+100.0,interferer on tones 20 to 27 (+20 dB),"anchored, moved off interferer",0 9 18 28 36 45 54 63,-6.063514028860668,,
+100.0,interferer on tones 20 to 27 (+20 dB),"centred, moved off interferer",4 12 19 28 36 44 52 60,-6.531944744696265,,
+100.0,interferer on tones 20 to 27 (+20 dB),genetic algorithm,3 11 19 28 36 44 52 60,-6.586162461302591,0.5821648999699391,764.0
+100.0,interferer on tones 44 to 51 (+20 dB),anchored,0 9 18 27 36 45 54 63,-1.1918636356395524,,
+100.0,interferer on tones 44 to 51 (+20 dB),centred,4 12 20 28 36 44 52 60,-1.6862420880091886,,
+100.0,interferer on tones 44 to 51 (+20 dB),"anchored, moved off interferer",0 9 18 27 36 43 54 63,-6.002752850503869,,
+100.0,interferer on tones 44 to 51 (+20 dB),"centred, moved off interferer",4 12 20 28 36 43 52 60,-6.531944744696265,,
+100.0,interferer on tones 44 to 51 (+20 dB),genetic algorithm,3 12 20 28 36 43 52 60,-6.560548331645011,0.5740422999951988,665.0

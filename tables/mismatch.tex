@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\caption{Loss of mismatched Wiener designs}
+\label{tab:mismatch}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{l cc cc cc cc}
+\toprule
+ & \multicolumn{2}{c}{NR type 1} & \multicolumn{2}{c}{NR type 2} & \multicolumn{2}{c}{LTE CRS} & \multicolumn{2}{c}{DVB-T2 PP3} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Design & Med. & Max & Med. & Max & Med. & Max & Med. & Max \\
+\midrule
+Exponential, 0.25 & 14.2 & 22.7 & 13.2 & 21.3 & 12.3 & 20.0 & 10.6 & 20.1 \\
+Exponential, 0.5 & 5.5 & 10.1 & 5.2 & 9.4 & 4.7 & 9.3 & 3.6 & 9.4 \\
+Exponential, 2 & 1.5 & 2.1 & 1.4 & 2.1 & 1.4 & 2.1 & 1.1 & 2.1 \\
+Exponential, 4 & 3.5 & 4.4 & 3.4 & 4.4 & 3.5 & 4.6 & 2.8 & 4.6 \\
+Span rule, 0.5 & 7.4 & 19.1 & 7.0 & 17.5 & 6.6 & 17.3 & 5.1 & 16.6 \\
+Span rule, 2 & 2.1 & 2.7 & 2.2 & 2.7 & 2.1 & 2.8 & 1.7 & 2.8 \\
+Uniform, 4 & 6.6 & 19.1 & 5.4 & 17.5 & 4.2 & 17.3 & 1.2 & 16.6 \\
+Uniform, 8 & 1.3 & 5.2 & 1.2 & 4.1 & 1.1 & 3.8 & 1.0 & 22.6 \\
+Uniform, 16 & 3.0 & 5.8 & 3.4 & 11.7 & 3.4 & 25.5 & 2.7 & 24.3 \\
+Prefix-wide & 4.2 & 10.6 & 4.4 & 10.7 & 6.0 & 13.5 & 11.7 & 20.6 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\leftskip=0pt\raggedright Loss relative to the matched design (dB), median and maximum over six exponential channels per map with delay spreads from 20 ns to a quarter of the cyclic prefix and the SNRs 5, 15 and 25 dB; exponential design or span rule with the actual delay spread times the factor shown, uniform design over that multiple of the delay spread, or prefix-wide design\par}
+\end{table*}

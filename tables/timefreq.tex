@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\caption{Two-step time-frequency estimators over an NR slot}
+\label{tab:timefreq}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{2}{c}{3 km/h} & \multicolumn{2}{c}{10 km/h} & \multicolumn{2}{c}{30 km/h} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Design & Med. & Max & Med. & Max & Med. & Max \\
+\midrule
+Averaging, span rule at the pilot SNR & 1.4 & 6.5 & 2.2 & 14.0 & 6.7 & 22.6 \\
+Averaging, span rule at the combined SNR & 0.9 & 5.9 & 2.0 & 14.0 & 6.7 & 22.6 \\
+Averaging, prefix-wide & 5.1 & 9.0 & 6.5 & 14.3 & 8.4 & 22.7 \\
+Averaging, exponential & 0.4 & 5.9 & 1.6 & 14.0 & 6.6 & 22.6 \\
+Averaging, matched & 0.0 & 5.2 & 1.2 & 14.0 & 6.6 & 22.6 \\
+Time Wiener, span rule at the combined SNR & 1.1 & 4.7 & 1.3 & 4.0 & 3.6 & 7.9 \\
+Time Wiener, exponential & 0.6 & 4.4 & 0.9 & 3.8 & 3.3 & 7.8 \\
+Time Wiener, matched & 0.2 & 2.2 & 0.6 & 2.2 & 2.9 & 7.8 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\leftskip=0pt\raggedright Loss relative to the best linear estimator over the slot (dB), median and maximum over the six NIST profiles, SNRs of 0 to 30~dB and two to four DM-RS symbols, NR type 1 grid, terminal speed 3, 10 or 30~km/h\par}
+\end{table*}
